@@ -1041,7 +1041,7 @@ task.spawn(function()
                     if distance > MAX_DISTANCE then return false end
 
                     pcall(function() hum.Health = 0 end)
-                    pcall(function() hum:TakeDamage(13990) end)
+                    pcall(function() hum:TakeDamage(13500) end)
                     pcall(function()
                         local tool = cachedChar:FindFirstChildOfClass("Tool")
                         if tool then tool:Activate() end
